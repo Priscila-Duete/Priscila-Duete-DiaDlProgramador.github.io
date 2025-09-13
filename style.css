@@ -1,0 +1,75 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgba(165, 42, 149, 0.264);
+  font-family: Arial, sans-serif;
+  
+  /* Flexbox */
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* centra vertical */
+  align-items: center;     /* centra horizontal */
+  min-height: 100vh;       /* ocupa toda la pantalla */
+  text-align: center;
+  padding: 20px;
+}
+
+/* Título */
+.programador {
+  border: solid 3px rgb(95, 5, 128);
+  padding: 12px 20px;
+  max-width: 90%;
+  margin-bottom: 20px;
+  font-size: 2rem;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  letter-spacing: 2px;
+  background-color: #f5e6f9;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Frase */
+.progfrase {
+  border: solid 3px rgb(95, 5, 128);
+  padding: 12px 16px;
+  max-width: 90%;
+  font-size: 3rem;
+  font-family: 'Lucida Sans', 'Lucida Grande', Verdana, sans-serif;
+  font-style: italic;
+  color: rgb(148, 6, 6);
+  background-color: #fdf2ff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* 📱 Responsive móviles */
+@media (max-width: 600px) {
+  .programador {
+    font-size: 1.5rem;
+    padding: 10px 14px;
+  }
+
+  .progfrase {
+    font-size: 1.3rem;
+    padding: 10px 12px;
+  }
+}
+
+/* 💻 Pantallas grandes */
+@media (min-width: 1024px) {
+  .programador {
+    font-size: 3rem;
+    max-width: 800px;
+  }
+
+  .progfrase {
+    font-size: 1.7rem;
+    max-width: 800px;
+  }
+}
+
